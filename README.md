@@ -1,3 +1,70 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# ADetailer for Automatic1111: Auto Face and Hand Fix
+
+**The ADetailer extension that the SECourses Automatic1111 installer sets up: it finds faces, hands and people in an image and repaints them in more detail.**
+
+<a href="https://www.patreon.com/posts/86307255"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Automatic1111 SD Web UI 1-Click Installer: SDXL, ControlNet, xFormers"></a>
+<a href="https://furkangozukara.com/apps/automatic1111-sd-web-ui-1-click-installer-sdxl-controlnet-xformers/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=AZg6vzWHOTA"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Automatic1111 SD Web UI 1-Click Installer: SDXL, ControlNet, xFormers](https://www.patreon.com/posts/86307255)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [Bing-su/adetailer](https://github.com/Bing-su/adetailer)
+
+ADetailer is the extension by Bing-su for Stable Diffusion web UIs. It detects faces, hands or whole people in a finished image, masks them and inpaints each one again, so small faces come out sharp.
+
+This repository is the copy that the SECourses Automatic1111 1-click installer downloads into the extensions folder, together with ControlNet and Deforum. Forge NEO users get their own copy, [adetailer_Forge_NEO](https://github.com/FurkanGozukara/adetailer_Forge_NEO).
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=AZg6vzWHOTA"><img src="https://img.youtube.com/vi/AZg6vzWHOTA/maxresdefault.jpg" width="100%" alt="Make AI Images on Your Own GPU: Stable Diffusion Automatic1111 Install to First Image (2022)"></a><br><a href="https://www.youtube.com/watch?v=AZg6vzWHOTA"><b>Make AI Images on Your Own GPU: Stable Diffusion Automatic1111 Install to First Image (2022)</b></a><br><a href="https://furkangozukara.com/videos/easiest-way-to-install-run-stable-diffusion-web-ui-on-pc-by-using/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=8Qf4x3-DFf4"><img src="https://img.youtube.com/vi/8Qf4x3-DFf4/maxresdefault.jpg" width="100%" alt="No GPU? Run Automatic1111 and Every ControlNet Model on a Cheap RunPod Cloud GPU (2024)"></a><br><a href="https://www.youtube.com/watch?v=8Qf4x3-DFf4"><b>No GPU? Run Automatic1111 and Every ControlNet Model on a Cheap RunPod Cloud GPU (2024)</b></a><br><a href="https://furkangozukara.com/videos/no-gpu-run-automatic1111-and-every-controlnet-model-on-a-cheap-runpod/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Automatic1111 SD Web UI 1-Click Installer: SDXL, ControlNet, xFormers](https://furkangozukara.com/apps/automatic1111-sd-web-ui-1-click-installer-sdxl-controlnet-xformers/): Automatic1111 SD Web UI 1-click installer V13 for Windows, RunPod and Massed Compute with ADetailer, ControlNet, Deforum and xFormers, tested on an RTX 5090.
+- [AI Image Generation and Editing Apps](https://furkangozukara.com/topics/ai-image/): Text-to-image and image editing apps and guides: Qwen Image, FLUX, HiDream, SANA, Forge, Automatic1111, InstantID, IC-Light, background removal and more.
+- [RunPod Storage Network Volume Tutorial With Automatic1111 & ControlNet](https://furkangozukara.com/apps/runpod-storage-network-volume-tutorial-with-automatic1111-controlnet/): RunPod Storage Network Volume tutorial: permanent storage you can mount on any GPU, plus the latest Automatic1111 with all ControlNet models and InstantID.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Stable Diffusion WebUI Forge NEO: 1-Click Installer for Windows & Cloud](https://www.patreon.com/posts/138694680)**: Forge NEO is the up-to-date, maintained Forge Web UI; the installer sets it up with Torch 2.13.0, CUDA 13 and precompiled xFormers and Flash Attention. ([guide](https://furkangozukara.com/apps/stable-diffusion-webui-forge-neo-1-click-installer-for-windows-cloud/))
+- **[Stable Diffusion WebUI Forge Classic: 1-Click Maintained Automatic1111](https://www.patreon.com/posts/138680643)**: Forge Classic is the up-to-date, maintained Automatic1111 Web UI; its smart launcher adds GPU-specific optimization flags automatically. ([guide](https://furkangozukara.com/apps/stable-diffusion-webui-forge-classic-1-click-maintained-automatic1111/))
+
+## ❓ Questions and answers
+
+**How do I install ADetailer in Automatic1111?**
+
+The 1-click installer in the [Automatic1111 post on Patreon](https://www.patreon.com/posts/86307255) sets up Automatic1111 with ADetailer, ControlNet and Deforum on Windows, RunPod and Massed Compute.
+
+**What does ADetailer do?**
+
+It detects faces, hands or people in a generated image and inpaints each of them again at a higher level of detail.
+
+**Should I use Automatic1111 or Forge NEO?**
+
+Automatic1111 is old. SECourses recommends the maintained [Forge NEO](https://www.patreon.com/posts/138694680), whose installer also includes ADetailer.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # 1 Click Installer for Automatic1111 SD Web UI, SDXL, ControlNet, All ControlNet Models, Full xFormers and Latest Libraries Support for RTX 5000 Series GPUs and All Other GPUs With Torch 2.8 and CUDA 12.9
 
 ## https://www.patreon.com/posts/86307255
