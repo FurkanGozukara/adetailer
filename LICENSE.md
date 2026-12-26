@@ -1,3 +1,16 @@
+## SECourses notice
+
+This repository is made to be only used by SECourses Patreon members.
+It must be used together with the related Patreon post:
+https://www.patreon.com/posts/86307255
+
+For any other use, ask me first through the About page of furkangozukara.com:
+https://furkangozukara.com/about/
+
+Original project: https://github.com/Bing-su/adetailer (original text kept below unchanged).
+
+---
+
                     GNU AFFERO GENERAL PUBLIC LICENSE
                        Version 3, 19 November 2007
 
